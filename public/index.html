@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#12071a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Most Fahmida | Software Engineer Portfolio</title>
+<meta name="description" content="Portfolio of Most Fahmida, Software Engineer (B.Sc. at Daffodil International University) interested in web development and cybersecurity.">
+<meta property="og:site_name" content="Most Fahmida — Software Engineer Portfolio">
+<meta property="og:title" content="Most Fahmida | Portfolio">
+<meta property="og:description" content="Software Engineer, web developer and cybersecurity enthusiast.">
+<meta property="og:type" content="website">
+
+<meta name="apple-mobile-web-app-title" content="Fahmida">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/all.min.js" defer></script>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<canvas id="network" aria-hidden="true"></canvas>
+
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#home" class="logo"><span class="b">&lt;</span>Fahmida<span class="b">/&gt;</span></a>
+    <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav id="menu" class="menu" aria-label="Main">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a>
+      <a href="#projects">Projects</a><a href="#services">Services</a><a href="#achievements">Achievements</a><a href="#cp">CP</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="badge"><i></i> Available for Opportunities</span>
+      <p class="hello">Hello, I’m</p>
+      <h1><span class="grad">MOST</span><br>FAHMIDA</h1>
+      <p class="typing">I’m a <b id="typed"></b><span class="caret">|</span></p>
+      <p class="lead">I am a Software Engineer, studying B.Sc. in Software Engineering at Daffodil International University, passionate about technology, problem-solving, software development, and cybersecurity. I enjoy learning new technologies and building creative digital solutions.</p>
+      <div class="btns">
+        <a href="#projects" class="btn primary">Explore My Work <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="/downloads/Most-Fahmida-CV.pdf" download="Most-Fahmida-CV.pdf" class="btn ghost">Download CV <i class="fa-solid fa-download"></i></a>
+      </div>
+      <div class="socials" data-socials></div>
+      <div class="stats">
+        <div><strong data-count="4">0</strong><small>Golden A+ Results</small></div>
+        <div><strong data-count="3">0</strong><small>Programming Languages</small></div>
+        <div><strong data-count="5">0</strong><small>Skill Areas</small></div>
+      </div>
+    </div>
+    <div class="photo-wrap">
+      <div class="photo"><img src="/images/portrait-1.jpg" alt="Portrait of Most Fahmida" width="420" height="560"></div>
+      <span class="chip c1"><i class="fa-solid fa-code"></i> Web Dev</span>
+      <span class="chip c2"><i class="fa-solid fa-shield-halved"></i> Cybersecurity</span>
+      <span class="chip c3"><i class="fa-solid fa-graduation-cap"></i> Software Engineer</span>
+    </div>
+  </div>
+  <a href="#about" class="scroll" aria-label="Scroll down"><i class="fa-solid fa-chevron-down"></i><small>Scroll Down</small></a>
+</section>
+
+<section id="about" class="section">
+  <div class="container">
+    <div class="head reveal"><span class="pill">Get to Know Me</span><h2>About <span>Me</span></h2><p>A little introduction about my background, interests, and goals.</p></div>
+    <div class="two about">
+      <div class="about-img reveal"><img src="/images/portrait-1.jpg" alt="Most Fahmida" loading="lazy"><span class="tag-badge"><i class="fa-solid fa-graduation-cap"></i> DIU — Software Engineering</span></div>
+      <div class="reveal">
+        <p class="lead big">I am <b>Most Fahmida</b>, a Software Engineer pursuing my B.Sc. in Software Engineering at <b>Daffodil International University</b> with a passion for technology, problem-solving and building creative digital solutions.</p>
+        <p class="lead">I earned Golden A+ (GPA 5.00) in PSC, JSC, SSC and HSC. I enjoy programming and web development, and I am growing my skills in <span class="teal">cybersecurity</span> and ethical hacking.</p>
+        <div class="goals">
+          <div class="card"><h3><i class="fa-solid fa-bullseye"></i>Career Interests</h3><p>Software development, web development, cybersecurity and ethical hacking.</p></div>
+          <div class="card"><h3><i class="fa-solid fa-flag-checkered"></i>Personal Goals</h3><p>To become a skilled software engineer who builds secure, useful software and keeps learning every day.</p></div>
+        </div>
+        <div class="info-grid">
+          <div class="irow"><span class="ib"><i class="fa-solid fa-user"></i></span><div><small>Name</small><b>Most Fahmida</b></div></div>
+          <div class="irow"><span class="ib"><i class="fa-solid fa-graduation-cap"></i></span><div><small>Education</small><b>B.Sc. in Software Engineering</b></div></div>
+          <div class="irow"><span class="ib"><i class="fa-solid fa-building-columns"></i></span><div><small>University</small><b>Daffodil International University</b></div></div>
+          <div class="irow"><span class="ib"><i class="fa-solid fa-laptop-code"></i></span><div><small>Department</small><b>Software Engineering</b></div></div>
+          <div class="irow"><span class="ib"><i class="fa-solid fa-school"></i></span><div><small>School &amp; College</small><b>Uttara High School and College</b></div></div>
+          <div class="irow"><span class="ib"><i class="fa-solid fa-award"></i></span><div><small>Results</small><b>Golden A+ (GPA 5.00) in PSC, JSC, SSC, HSC</b></div></div>
+          <div class="irow"><span class="ib"><i class="fa-solid fa-location-dot"></i></span><div><small>Location</small><b>Dhaka, Bangladesh</b></div></div>
+          <div class="irow"><span class="ib"><i class="fa-solid fa-envelope"></i></span><div><small>Email</small><b>eshamaisha04@gmail.com</b></div></div>
+        </div>
+        <div class="btns"><a href="/downloads/Most-Fahmida-CV.pdf" download="Most-Fahmida-CV.pdf" class="btn primary">Download My CV <i class="fa-solid fa-download"></i></a><a href="https://www.facebook.com/mostfahmida16" target="_blank" rel="noopener" class="btn ghost">Facebook <i class="fa-brands fa-facebook"></i></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="section">
+  <div class="container">
+    <div class="head reveal"><span class="pill">Career Journey</span><h2>Academic <span>Journey</span></h2><p>My learning journey, practical experience, and professional development.</p></div>
+    <div class="grid2" id="timeline"></div>
+  </div>
+</section>
+
+<section id="results" class="section">
+  <div class="container">
+    <div class="head reveal"><span class="pill">Academic Performance</span><h2>My <span>Results</span></h2><p>My academic results from PSC to university.</p></div>
+    <div class="two results">
+      <div class="rtl reveal" id="rtl"><div class="rline"></div></div>
+      <div class="chart-col">
+        <div class="card chart reveal"><h3><i class="fa-solid fa-chart-column"></i>School &amp; College GPA <small>(out of 5.00)</small></h3><div class="bars" id="schoolBars"></div></div>
+        <div class="card chart reveal"><h3><i class="fa-solid fa-chart-line"></i>University CGPA <small>(out of 4.00)</small></h3><div class="bars" id="uniBars"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="section">
+  <div class="container">
+    <div class="head reveal"><span class="pill">What I Know</span><h2>My <span>Skills</span></h2><p>Technologies and tools I work with.</p></div>
+    <div class="grid3" id="skillGrid"></div>
+  </div>
+</section>
+
+<section id="projects" class="section">
+  <div class="container">
+    <div class="head reveal"><span class="pill">My Recent Work</span><h2>Featured <span>Projects</span></h2><p>Explore some of my academic, personal, and creative projects.</p></div>
+    <div class="filters" id="filters"></div>
+    <div class="grid3" id="projectGrid"></div>
+  </div>
+</section>
+
+<section id="services" class="section">
+  <div class="container">
+    <div class="head reveal"><span class="pill">What I Offer</span><h2>My <span>Services</span></h2><p>Services that match my current skills.</p></div>
+    <div class="grid4" id="serviceGrid"></div>
+  </div>
+</section>
+
+<section id="achievements" class="section">
+  <div class="container">
+    <div class="head reveal"><span class="pill">Milestones</span><h2>Achievements &amp; <span>Learning</span></h2><p>Certificates, workshops and milestones — one achievement at a time.</p></div>
+    <div class="filters" id="achievementFilters" aria-label="Filter achievements"></div><p id="achievementCount" class="achievement-count" role="status"></p><div class="certificate-grid" id="certificateGrid"></div><h3 class="milestones-title">Academic &amp; learning milestones</h3><div class="grid3" id="achGrid"></div>
+  </div>
+</section>
+
+<section id="cp" class="section">
+  <div class="container">
+    <div class="head reveal"><span class="pill">Problem Solving</span><h2>Competitive <span>Programming</span></h2><p>My problem-solving practice across platforms.</p></div>
+    <div class="grid4" id="cpGrid"></div>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <div class="container">
+    <div class="head reveal"><span class="pill">Get In Touch</span><h2>Contact <span>Me</span></h2><p>Have a project, collaboration idea, or opportunity? Feel free to contact me.</p></div>
+    <div class="two">
+      <div class="reveal contact-info" id="contactInfo"></div>
+      <form class="card reveal" id="form" novalidate>
+        <input name="name" placeholder="Your Name" aria-label="Full Name" required autocomplete="name">
+        <input name="email" placeholder="Your Email" aria-label="Email Address" required type="email" autocomplete="email">
+        <input name="subject" placeholder="Subject" aria-label="Subject" required>
+        <textarea name="message" rows="5" placeholder="Your Message" aria-label="Message" required></textarea>
+        <button class="btn primary" type="submit">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+        <p id="formMsg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+<dialog id="certificateViewer" aria-labelledby="viewerTitle"><div class="viewer-top"><h3 id="viewerTitle"></h3><button class="viewer-close" aria-label="Close certificate" type="button">&times;</button></div><img id="viewerImage" alt=""><a id="viewerDownload" class="btn ghost" download>Download image <i class="fa-solid fa-download"></i></a></dialog>
+
+<footer class="footer">
+  <div class="container">
+    <div class="cols">
+      <div><a href="#home" class="logo"><span class="b">&lt;</span>Fahmida<span class="b">/&gt;</span></a><p class="fdesc">Software Engineer. Passionate about web development, problem-solving and cybersecurity. Designed with passion and creativity.</p></div>
+      <div><h4>Quick Links</h4><nav class="links" aria-label="Footer"><a href="#home">Home</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#results">Results</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#achievements">Achievements</a><a href="/downloads/Most-Fahmida-CV.pdf" download>Download CV</a><a href="#contact">Contact</a></nav></div>
+      <div><h4>Follow Me</h4><div class="socials" data-socials></div></div>
+    </div>
+    <div class="bottom"><span>© <span id="year"></span> Most Fahmida. All rights reserved.</span><span>Designed with <i class="fa-solid fa-heart"></i> by Fahmida</span></div>
+  </div>
+</footer>
+<button id="toTop" class="to-top" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
+<script src="/app.js" defer></script>
+</body>
+</html>
